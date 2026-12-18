@@ -1,0 +1,10 @@
+name:first workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+      - name: Run a one-line script
+        run: echo "Hello, World!"
